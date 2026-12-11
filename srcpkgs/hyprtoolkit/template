@@ -11,7 +11,7 @@ makedepends="abseil-cpp-devel MesaLib-devel aquamarine cairo-devel gtest-devel h
  pango-devel pixman-devel wayland-devel wayland-protocols
  libjpeg-turbo-devel libwebp-devel librsvg-devel file-devel libjxl-devel"
 short_desc="Modern C++ Wayland-native GUI toolkit"
-maintainer="Sofiya <sofiya@v.org>"
+maintainer="Cronvs <x@chron.is>"
 license="BSD-3-Clause"
 homepage="https://github.com/hyprwm/hyprtoolkit"
 distfiles="https://github.com/hyprwm/hyprtoolkit/archive/refs/tags/v${version}.tar.gz"
